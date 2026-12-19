@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="原片和精修照改过文件名也可以配对。选择两个文件夹，在浏览器里拖动分隔线、放大对比细节，照片留在本机。">
+<meta name="theme-color" content="#102f3b">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://musicten.github.io/vow/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="哇哦 vow · 婚纱照对比">
+<meta property="og:description" content="原片和精修照改过文件名也可以配对。选择两个文件夹，在浏览器里拖动分隔线、放大对比细节，照片留在本机。">
+<meta property="og:url" content="https://musicten.github.io/vow/">
+<meta property="og:image" content="https://musicten.github.io/vow/assets/preview.jpg">
+<meta property="og:image:alt" content="在婚纱照上滑动分隔线查看原片和精修效果">
+<meta name="twitter:card" content="summary_large_image">
+<title>哇哦 vow · 婚纱照对比</title>
+<link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iNTYwIiB2aWV3Qm94PSIwIDAgMTIwIDExMiIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTYwIDM0QTI5IDI5IDAgMCAxIDExOCAzNFYxMDJINjBaIiBmaWxsPSIjMTAyRjQxIi8+PHBhdGggZD0iTTM0IDQ0SDYwTDg0IDMwVjk4SDMwWiIgZmlsbD0iIzEwMkY0MSIvPjxwYXRoIGQ9Ik0xOSA0OUMxMiAzOCAxNCAxOCAzMiAxN0M0MyAxNiA0OCAyMiA0OSAzMFE0OS44IDM0IDUwLjcgMzVMNTUgNDEuM1E1NiA0My4yIDUyIDQzLjVMNTEgNDUuMVE1Mi44IDQ3IDQ5LjMgNDhRNTEuMyA0OS40IDUwIDUwLjRRNDkuMyA1MSA0OS43IDUyLjZDNTAuMyA1Ny44IDQ2LjIgNTguMyAzOS41IDU2LjVRMzguMiA2NCA0NyA2OUw1MiA4NEgxMkwxNyA3MFEyNiA2NSAyNiA1NloiIGZpbGw9IiNGM0FGNzgiLz48cGF0aCBkPSJNNDkuNSAzMUM0NiAzMCA0MiAyNiA0MSAyMUMzOCAzMiAyNSAzMSAyOSA0OUwyNSA1OEMxNiA1OSA2IDQ2IDkgMzFDMTIgMTQgMjQgOCAzNiAxMlE0OSAxNCA0OS41IDMxWiIgZmlsbD0iIzEzMkQzRCIvPjxwYXRoIGQ9Ik0yMyA1N0MyMCA2NiA0IDY1IDMuNyA1M1EzIDQzIDEzIDQxTDIzIDUzWiIgZmlsbD0iIzEzMkQzRCIvPjxwYXRoIGQ9Ik0xMSA3NkMyMSA4MCAzOSA3NyA0NiA3MFE1MiA3NiA1NSAxMDJINEM0IDk0IDYgODIgMTEgNzZaIiBmaWxsPSIjMDY3NzczIi8+PHBhdGggZD0iTTExIDc1UTMxIDc1IDQ1IDY2TDQ5IDcxUTM4IDgwIDcgODRROCA3OSAxMSA3NVoiIGZpbGw9IiMxOTlBOEMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjAgMCkgc2NhbGUoLTEgMSkiPjxwYXRoIGQ9Ik0xOSA0OUMxMiAzOCAxNCAxOCAzMiAxN0M0MyAxNiA0OCAyMiA0OSAzMFE0OS44IDM0IDUwLjcgMzVMNTUgNDEuM1E1NiA0My4yIDUyIDQzLjVMNTEgNDUuMVE1Mi44IDQ3IDQ5LjMgNDhRNTEuMyA0OS40IDUwIDUwLjRRNDkuMyA1MSA0OS43IDUyLjZDNTAuMyA1Ny44IDQ2LjIgNTguMyAzOS41IDU2LjVRMzguMiA2NCA0NyA2OUw1MiA4NEgxMkwxNyA3MFEyNiA2NSAyNiA1NloiIGZpbGw9IiNGRkYxQ0QiLz48cGF0aCBkPSJNNDkuNSAzMUM0NiAzMCA0MiAyNiA0MSAyMUMzOCAzMiAyNSAzMSAyOSA0OUwyNSA1OEMxNiA1OSA2IDQ2IDkgMzFDMTIgMTQgMjQgOCAzNiAxMlE0OSAxNCA0OS41IDMxWiIgZmlsbD0iIzA1NjU2OCIvPjxwYXRoIGQ9Ik0yMyA1N0MyMCA2NiA0IDY1IDMuNyA1M1EzIDQzIDEzIDQxTDIzIDUzWiIgZmlsbD0iIzA1NjU2OCIvPjxwYXRoIGQ9Ik0xMSA3NkMyMSA4MCAzOSA3NyA0NiA3MFE1MiA3NiA1NSAxMDJINEM0IDk0IDYgODIgMTEgNzZaIiBmaWxsPSIjMjk5Rjk2Ii8+PHBhdGggZD0iTTExIDc1UTMxIDc1IDQ1IDY2TDQ5IDcxUTM4IDgwIDcgODRROCA3OSAxMSA3NVoiIGZpbGw9IiM4MUNFQjkiLz48L2c+PHBhdGggZD0iTTYwIDQ4QzYzLjQgNDggNjUuOCA1MC41IDY1LjggNTRRNjUuOCA1Ny42IDYyLjYgNTkuNVE2Mi42IDYxIDY2LjMgNjJRNzAuOSA2My4zIDY4LjUgNjdMNjQuNyA3NFE2My41IDc5IDgwIDEwMkg0MFE1Ni41IDc5IDU1LjMgNzRMNTEuNSA2N1E0OS4xIDYzLjMgNTMuNyA2MlE1Ny40IDYxIDU3LjQgNTkuNVE1NC4yIDU3LjYgNTQuMiA1NEM1NC4yIDUwLjUgNTYuNiA0OCA2MCA0OFoiIGZpbGw9IiNGRkY5RUEiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjQ4IiByPSIyLjYiIGZpbGw9IiNGRkY5RUEiLz48L3N2Zz4=">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="brand">
+ <img class="portrait" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iNTYwIiB2aWV3Qm94PSIwIDAgMTIwIDExMiIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTYwIDM0QTI5IDI5IDAgMCAxIDExOCAzNFYxMDJINjBaIiBmaWxsPSIjMjc0ODU4Ii8+PHBhdGggZD0iTTM0IDQ0SDYwTDg0IDMwVjk4SDMwWiIgZmlsbD0iIzI3NDg1OCIvPjxwYXRoIGQ9Ik0xOSA0OUMxMiAzOCAxNCAxOCAzMiAxN0M0MyAxNiA0OCAyMiA0OSAzMFE0OS44IDM0IDUwLjcgMzVMNTUgNDEuM1E1NiA0My4yIDUyIDQzLjVMNTEgNDUuMVE1Mi44IDQ3IDQ5LjMgNDhRNTEuMyA0OS40IDUwIDUwLjRRNDkuMyA1MSA0OS43IDUyLjZDNTAuMyA1Ny44IDQ2LjIgNTguMyAzOS41IDU2LjVRMzguMiA2NCA0NyA2OUw1MiA4NEgxMkwxNyA3MFEyNiA2NSAyNiA1NloiIGZpbGw9IiNGM0FGNzgiLz48cGF0aCBkPSJNNDkuNSAzMUM0NiAzMCA0MiAyNiA0MSAyMUMzOCAzMiAyNSAzMSAyOSA0OUwyNSA1OEMxNiA1OSA2IDQ2IDkgMzFDMTIgMTQgMjQgOCAzNiAxMlE0OSAxNCA0OS41IDMxWiIgZmlsbD0iIzQzNzI4MyIvPjxwYXRoIGQ9Ik0yMyA1N0MyMCA2NiA0IDY1IDMuNyA1M1EzIDQzIDEzIDQxTDIzIDUzWiIgZmlsbD0iIzQzNzI4MyIvPjxwYXRoIGQ9Ik0zMCAzMy41UTM4IDM4LjUgNDYgMzRRNDMgMzguNyAzOCAzOC41UTMzIDM4IDMwIDMzLjVaIiBmaWxsPSIjMTAyRjQxIi8+PGNpcmNsZSBjeD0iMjUiIGN5PSI0OSIgcj0iMy42NSIgZmlsbD0iI0ZGRjhEQyIvPjxwYXRoIGQ9Ik0xMSA3NkMyMSA4MCAzOSA3NyA0NiA3MFE1MiA3NiA1NSAxMDJINEM0IDk0IDYgODIgMTEgNzZaIiBmaWxsPSIjMDY3NzczIi8+PHBhdGggZD0iTTExIDc1UTMxIDc1IDQ1IDY2TDQ5IDcxUTM4IDgwIDcgODRROCA3OSAxMSA3NVoiIGZpbGw9IiMxOTlBOEMiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjAgMCkgc2NhbGUoLTEgMSkiPjxwYXRoIGQ9Ik0xOSA0OUMxMiAzOCAxNCAxOCAzMiAxN0M0MyAxNiA0OCAyMiA0OSAzMFE0OS44IDM0IDUwLjcgMzVMNTUgNDEuM1E1NiA0My4yIDUyIDQzLjVMNTEgNDUuMVE1Mi44IDQ3IDQ5LjMgNDhRNTEuMyA0OS40IDUwIDUwLjRRNDkuMyA1MSA0OS43IDUyLjZDNTAuMyA1Ny44IDQ2LjIgNTguMyAzOS41IDU2LjVRMzguMiA2NCA0NyA2OUw1MiA4NEgxMkwxNyA3MFEyNiA2NSAyNiA1NloiIGZpbGw9IiNGRkYxQ0QiLz48cGF0aCBkPSJNNDkuNSAzMUM0NiAzMCA0MiAyNiA0MSAyMUMzOCAzMiAyNSAzMSAyOSA0OUwyNSA1OEMxNiA1OSA2IDQ2IDkgMzFDMTIgMTQgMjQgOCAzNiAxMlE0OSAxNCA0OS41IDMxWiIgZmlsbD0iIzIxOGU4YiIvPjxwYXRoIGQ9Ik0yMyA1N0MyMCA2NiA0IDY1IDMuNyA1M1EzIDQzIDEzIDQxTDIzIDUzWiIgZmlsbD0iIzIxOGU4YiIvPjxwYXRoIGQ9Ik0zMCAzMy41UTM4IDM4LjUgNDYgMzRRNDMgMzguNyAzOCAzOC41UTMzIDM4IDMwIDMzLjVaIiBmaWxsPSIjMTAyRjQxIi8+PGNpcmNsZSBjeD0iMjUiIGN5PSI0OSIgcj0iMy42NSIgZmlsbD0iI0ZGRjhEQyIvPjxwYXRoIGQ9Ik0xMSA3NkMyMSA4MCAzOSA3NyA0NiA3MFE1MiA3NiA1NSAxMDJINEM0IDk0IDYgODIgMTEgNzZaIiBmaWxsPSIjMjk5Rjk2Ii8+PHBhdGggZD0iTTExIDc1UTMxIDc1IDQ1IDY2TDQ5IDcxUTM4IDgwIDcgODRROCA3OSAxMSA3NVoiIGZpbGw9IiM4MUNFQjkiLz48L2c+PHBhdGggZD0iTTYwIDQ4QzYzLjQgNDggNjUuOCA1MC41IDY1LjggNTRRNjUuOCA1Ny42IDYyLjYgNTkuNVE2Mi42IDYxIDY2LjMgNjJRNzAuOSA2My4zIDY4LjUgNjdMNjQuNyA3NFE2My41IDc5IDgwIDEwMkg0MFE1Ni41IDc5IDU1LjMgNzRMNTEuNSA2N1E0OS4xIDYzLjMgNTMuNyA2MlE1Ny40IDYxIDU3LjQgNTkuNVE1NC4yIDU3LjYgNTQuMiA1NEM1NC4yIDUwLjUgNTYuNiA0OCA2MCA0OFoiIGZpbGw9IiNGRkY5RUEiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjQ4IiByPSIyLjYiIGZpbGw9IiNGRkY5RUEiLz48L3N2Zz4=">
+ <strong>哇哦</strong><i></i><span>婚纱照对比</span></div>
+ <div class="actions">
+ <button id="language" data-i="globe" title="Switch to English" aria-label="Switch to English"><span>EN</span></button>
+ <button id="theme" class="iconbtn" title="切换到夜幕主题" aria-label="切换到夜幕主题"></button>
+ <button id="help" class="iconbtn" data-i="keyboard" title="快捷键与使用帮助" aria-label="快捷键与使用帮助"></button>
+ <i class="rule"></i>
+ <button class="neutral" id="folder" data-i="folder" title="双文件夹配对或导入单个文件夹" aria-label="双文件夹配对"><span class="fullLabel">双文件夹配对</span><span aria-hidden="true" class="compactLabel">Folders</span></button>
+ <button class="primary" id="add" data-i="plus" aria-label="导入图片"><span class="fullLabel">导入图片</span><span aria-hidden="true" class="compactLabel">Import</span></button></div>
+</header>
+<div class="workspace">
+<main>
+ <div class="topbar">
+  <div class="current"><h1 id="currentName"></h1><span id="example">AI 示例</span><button hidden id="pairStatus"></button></div>
+  <div class="modes" aria-label="对比方式">
+  <button id="slide" aria-pressed="true" data-i="split">滑动对比</button><button id="parallel" aria-pressed="false" data-i="side">并排对比</button></div>
+  <div class="commands"><button id="swap" data-i="swap" title="交换左右 (X)" aria-label="交换左右"><span>交换左右</span></button><i class="rule"></i><button id="expand" class="iconbtn" data-i="expand" title="全屏对比 (F)" aria-label="全屏对比"></button><button id="reveal" class="iconbtn" data-i="panel" title="展开图组" aria-label="展开图组"></button></div>
+ </div>
+ <section id="stage" class="demo" aria-label="对比画布">
+<div id="right" class="layer"><img alt="修图后" draggable="false"></div>
+<div id="left" class="layer"><img alt="原图" draggable="false"></div>
+<div class="tag" id="tagA">原图</div><div class="tag" id="tagB">修图后</div>
+<div class="caption a" hidden></div><div class="caption b" hidden></div>
+<div id="slider" role="slider" aria-label="原图显示比例" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0"><div id="knob" data-i="knob"></div></div>
+<div id="notice" role="status" hidden></div>
+</section>
+<button id="exit" data-i="shrink">退出全屏</button>
+
+ <div class="tools">
+  <button class="iconbtn" id="mobileHelp" data-i="keyboard" title="快捷键与使用帮助" aria-label="快捷键与使用帮助"></button>
+  <div class="details" title="图片尺寸"><i data-i="photo"></i><span id="dimensions"></span></div>
+  <div class="zoom">
+   <button id="minus" data-i="minus" aria-label="缩小" title="缩小"></button>
+   <input id="scaleBar" type="range" min="0" max="100" value="0" step="0.5" aria-label="缩放两张图片">
+   <button id="plus" data-i="plus" aria-label="放大" title="放大"></button><i class="rule"></i>
+   <button id="percent" title="重置缩放与位置">100%</button>
+  </div>
+  <button id="fit" data-i="fit" aria-label="适应画布" title="适应画布 (0)"><span>适应画布</span></button>
+ </div>
+</main>
+<aside aria-label="图组导航">
+ <div class="library"><div id="collection"><i data-i="layers"></i><span>示例图组</span></div><span id="total"></span>
+ <button id="collapse" class="iconbtn" data-i="panel" title="收起图组" aria-label="收起图组"></button>
+ <button id="manage" hidden data-i="tune">管理配对</button>
+ </div>
+ <div class="rail"><div id="strip"></div></div>
+ <div class="navigate"><button class="step" id="prev" data-i="prev" title="上一组" aria-label="上一组"></button><span id="count"></span><button class="step" id="next" data-i="next" title="下一组" aria-label="下一组"></button></div>
+ <div class="privacy" title="图片只在浏览器本地读取，不会上传">
+ <div data-i="shield">本地处理，照片不上传</div>
+ <svg xmlns="http://www.w3.org/2000/svg" class="scenery posy" viewBox="0 0 120 80" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><g transform="translate(10 67) rotate(-27) scale(1.15)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#17685f"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(14 53) rotate(11) scale(1.15)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(21 66) rotate(45) scale(1.15)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#7caf93"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(45 70) rotate(25) scale(1.1)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#245d59"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(54 64) rotate(12) scale(0.78)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#9fc8aa"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(59 61) rotate(41) scale(1.05)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(75 67) rotate(53) scale(1.28)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#7caf93"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(87 73) rotate(75) scale(1.25)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(82 76) rotate(102) scale(1.25)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#245d59"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(63 78) rotate(87) scale(1.26)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#17685f"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(58 76) rotate(125) scale(1.12)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(26 76) rotate(-92) scale(1.3)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#17685f"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(27 72) rotate(-132) scale(1.1)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(6 62) rotate(-65) scale(1.2)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#245d59"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><path d="M33 69Q28 38 42 16M35 36L29 25M34 44L49 29M67 72Q84 49 103 44M91 50L93 38M95 48L108 51" stroke="#c59951" stroke-width="1.45" fill="none"/><ellipse cx="43" cy="15" rx="2.6" ry="4" fill="#e4b666" transform="rotate(29 43 15)"/><ellipse cx="29" cy="25" rx="2.6" ry="4" fill="#e4b666" transform="rotate(-34 29 25)"/><ellipse cx="49" cy="28" rx="2.6" ry="4" fill="#e4b666" transform="rotate(35 49 28)"/><ellipse cx="104" cy="43" rx="2.6" ry="4" fill="#e4b666" transform="rotate(51 104 43)"/><ellipse cx="93" cy="38" rx="2.6" ry="4" fill="#e4b666" transform="rotate(15 93 38)"/><ellipse cx="109" cy="51" rx="2.6" ry="4" fill="#e4b666" transform="rotate(98 109 51)"/><g transform="translate(16 57) rotate(-17) scale(0.73)">
+ <path fill="#f9e7bf" d="M-23 2Q-27-11-15-14Q-12-24-1-21Q9-25 14-17Q26-15 22-4Q29 7 17 14Q10 24 1 21Q-11 26-16 15Q-25 12-23 2Z"/>
+ <path fill="#fff9e9" d="M-23 4Q-26-12-15-14Q-11-24 1-21Q10-24 15-15Q4-19-5-14Q-20-10-23 4Z"/>
+ <path fill="#efc280" d="M-17-1Q-16-13-2-15Q10-19 17-7Q22 9 4 16Q-16 18-17-1Z"/>
+ <path fill="#fff9e9" d="M-11 5Q-16-8-4-12Q8-16 14-5Q-2-14-11 5Z"/>
+ <path fill="#dc9948" d="M-8 4C-11-7 6-11 10-3Q16 10 0 11Q-6 11-8 4"/>
+ <path fill="#f9e7bf" d="M-8 5C-12-3 0-10 7-5Q-4-6-4 3Q4 7 6-2Q12 6 3 9Q-3 11-8 5"/>
+ <path fill="#b2743c" d="M-2 2Q-2-4 4-2Q4 2-2 2"/>
+ <path fill="#f9e7bf" d="M-19-4Q-10 14 9 10Q-4 22-16 13Z"/>
+ <path fill="#fff9e9" d="M-23 1Q-17 15-2 15Q11 16 19 6Q15 22 0 22Q-20 23-23 1Z"/>
+ <path fill="#fff9e9" d="M16-11Q26 1 12 9Q18-1 16-11Z"/></g><g transform="translate(69 68) rotate(27) scale(0.68)">
+ <path fill="#f9e7bf" d="M-23 2Q-27-11-15-14Q-12-24-1-21Q9-25 14-17Q26-15 22-4Q29 7 17 14Q10 24 1 21Q-11 26-16 15Q-25 12-23 2Z"/>
+ <path fill="#fff9e9" d="M-23 4Q-26-12-15-14Q-11-24 1-21Q10-24 15-15Q4-19-5-14Q-20-10-23 4Z"/>
+ <path fill="#efc280" d="M-17-1Q-16-13-2-15Q10-19 17-7Q22 9 4 16Q-16 18-17-1Z"/>
+ <path fill="#fff9e9" d="M-11 5Q-16-8-4-12Q8-16 14-5Q-2-14-11 5Z"/>
+ <path fill="#dc9948" d="M-8 4C-11-7 6-11 10-3Q16 10 0 11Q-6 11-8 4"/>
+ <path fill="#f9e7bf" d="M-8 5C-12-3 0-10 7-5Q-4-6-4 3Q4 7 6-2Q12 6 3 9Q-3 11-8 5"/>
+ <path fill="#b2743c" d="M-2 2Q-2-4 4-2Q4 2-2 2"/>
+ <path fill="#f9e7bf" d="M-19-4Q-10 14 9 10Q-4 22-16 13Z"/>
+ <path fill="#fff9e9" d="M-23 1Q-17 15-2 15Q11 16 19 6Q15 22 0 22Q-20 23-23 1Z"/>
+ <path fill="#fff9e9" d="M16-11Q26 1 12 9Q18-1 16-11Z"/></g><g transform="translate(39 68) rotate(0) scale(1.03)">
+ <path fill="#fac8ac" d="M-23 2Q-27-11-15-14Q-12-24-1-21Q9-25 14-17Q26-15 22-4Q29 7 17 14Q10 24 1 21Q-11 26-16 15Q-25 12-23 2Z"/>
+ <path fill="#ffead6" d="M-23 4Q-26-12-15-14Q-11-24 1-21Q10-24 15-15Q4-19-5-14Q-20-10-23 4Z"/>
+ <path fill="#ed9984" d="M-17-1Q-16-13-2-15Q10-19 17-7Q22 9 4 16Q-16 18-17-1Z"/>
+ <path fill="#ffead6" d="M-11 5Q-16-8-4-12Q8-16 14-5Q-2-14-11 5Z"/>
+ <path fill="#d77565" d="M-8 4C-11-7 6-11 10-3Q16 10 0 11Q-6 11-8 4"/>
+ <path fill="#fac8ac" d="M-8 5C-12-3 0-10 7-5Q-4-6-4 3Q4 7 6-2Q12 6 3 9Q-3 11-8 5"/>
+ <path fill="#b95649" d="M-2 2Q-2-4 4-2Q4 2-2 2"/>
+ <path fill="#fac8ac" d="M-19-4Q-10 14 9 10Q-4 22-16 13Z"/>
+ <path fill="#ffead6" d="M-23 1Q-17 15-2 15Q11 16 19 6Q15 22 0 22Q-20 23-23 1Z"/>
+ <path fill="#ffead6" d="M16-11Q26 1 12 9Q18-1 16-11Z"/></g><g transform="translate(11 80) rotate(53) scale(1)"><path d="M0 0C-13-5-9-21-4-30Q13-14 0 0Z" fill="#438779"/></g><g transform="translate(54 87) rotate(75) scale(1)"><path d="M0 0Q7-24-3-32Q-13-17 0 0Z" fill="#245d59"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" class="scenery rings" viewBox="0 0 100 80" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><defs>
+<linearGradient id="weddingGold" x1="0" y1="0" x2=".92" y2=".65"><stop stop-color="#b7782a"/><stop offset=".27" stop-color="#f4c977"/><stop offset=".53" stop-color="#cf8b32"/><stop offset=".8" stop-color="#ffda8f"/><stop offset="1" stop-color="#b77a33"/></linearGradient>
+</defs>
+<g fill="none" stroke="url(#weddingGold)" stroke-width="4.6">
+<circle cx="39" cy="46" r="18"/><circle cx="61" cy="46" r="18"/></g>
+<path d="M51 60Q54 57 56 52" stroke="#bf8031" stroke-width="4.4" fill="none"/>
+<g transform="translate(68 29) rotate(22)"><path d="M0 0L-10-10L-5-16H5L10-10Z" fill="#fff9e9" stroke="#bc853e" stroke-width="1.6"/><path d="M0-1L-4-10H4ZM-9-10L-5-15L-4-10ZM4-10L5-15L9-10Z" fill="#efbf6c"/><path d="M-9-10H9M-4-10L0-15L4-10" fill="none" stroke="#c58d46" stroke-width="1.05"/></g>
+<path fill="#e9b457" d="M30 10Q31 17 37 18Q31 19 30 26Q29 19 23 18Q29 17 30 10ZM13 35Q14 40 18 41Q14 42 13 47Q12 42 8 41Q12 40 13 35ZM88 39Q89 46 94 47Q89 48 88 55Q87 48 82 47Q87 46 88 39Z"/></svg><svg xmlns="http://www.w3.org/2000/svg" class="scenery posy end" viewBox="0 0 120 80" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><g transform="translate(120 0) scale(-1 1)"><g transform="translate(10 67) rotate(-27) scale(1.15)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#17685f"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(14 53) rotate(11) scale(1.15)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(21 66) rotate(45) scale(1.15)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#7caf93"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(45 70) rotate(25) scale(1.1)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#245d59"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(54 64) rotate(12) scale(0.78)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#9fc8aa"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(59 61) rotate(41) scale(1.05)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(75 67) rotate(53) scale(1.28)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#7caf93"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(87 73) rotate(75) scale(1.25)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(82 76) rotate(102) scale(1.25)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#245d59"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(63 78) rotate(87) scale(1.26)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#17685f"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(58 76) rotate(125) scale(1.12)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(26 76) rotate(-92) scale(1.3)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#17685f"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(27 72) rotate(-132) scale(1.1)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#438779"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><g transform="translate(6 62) rotate(-65) scale(1.2)"><path d="M0 0C-12-9-4-23 2-31C9-19 11-8 0 0" fill="#245d59"/><path d="M0 0Q1-16 2-25Q-2-11 0 0" fill="#fffce4" opacity=".45"/></g><path d="M33 69Q28 38 42 16M35 36L29 25M34 44L49 29M67 72Q84 49 103 44M91 50L93 38M95 48L108 51" stroke="#c59951" stroke-width="1.45" fill="none"/><ellipse cx="43" cy="15" rx="2.6" ry="4" fill="#e4b666" transform="rotate(29 43 15)"/><ellipse cx="29" cy="25" rx="2.6" ry="4" fill="#e4b666" transform="rotate(-34 29 25)"/><ellipse cx="49" cy="28" rx="2.6" ry="4" fill="#e4b666" transform="rotate(35 49 28)"/><ellipse cx="104" cy="43" rx="2.6" ry="4" fill="#e4b666" transform="rotate(51 104 43)"/><ellipse cx="93" cy="38" rx="2.6" ry="4" fill="#e4b666" transform="rotate(15 93 38)"/><ellipse cx="109" cy="51" rx="2.6" ry="4" fill="#e4b666" transform="rotate(98 109 51)"/><g transform="translate(16 57) rotate(-17) scale(0.73)">
+ <path fill="#fac8ac" d="M-23 2Q-27-11-15-14Q-12-24-1-21Q9-25 14-17Q26-15 22-4Q29 7 17 14Q10 24 1 21Q-11 26-16 15Q-25 12-23 2Z"/>
+ <path fill="#ffead6" d="M-23 4Q-26-12-15-14Q-11-24 1-21Q10-24 15-15Q4-19-5-14Q-20-10-23 4Z"/>
+ <path fill="#ed9984" d="M-17-1Q-16-13-2-15Q10-19 17-7Q22 9 4 16Q-16 18-17-1Z"/>
+ <path fill="#ffead6" d="M-11 5Q-16-8-4-12Q8-16 14-5Q-2-14-11 5Z"/>
+ <path fill="#d77565" d="M-8 4C-11-7 6-11 10-3Q16 10 0 11Q-6 11-8 4"/>
+ <path fill="#fac8ac" d="M-8 5C-12-3 0-10 7-5Q-4-6-4 3Q4 7 6-2Q12 6 3 9Q-3 11-8 5"/>
+ <path fill="#b95649" d="M-2 2Q-2-4 4-2Q4 2-2 2"/>
+ <path fill="#fac8ac" d="M-19-4Q-10 14 9 10Q-4 22-16 13Z"/>
+ <path fill="#ffead6" d="M-23 1Q-17 15-2 15Q11 16 19 6Q15 22 0 22Q-20 23-23 1Z"/>
+ <path fill="#ffead6" d="M16-11Q26 1 12 9Q18-1 16-11Z"/></g><g transform="translate(69 68) rotate(27) scale(0.68)">
+ <path fill="#f9e7bf" d="M-23 2Q-27-11-15-14Q-12-24-1-21Q9-25 14-17Q26-15 22-4Q29 7 17 14Q10 24 1 21Q-11 26-16 15Q-25 12-23 2Z"/>
+ <path fill="#fff9e9" d="M-23 4Q-26-12-15-14Q-11-24 1-21Q10-24 15-15Q4-19-5-14Q-20-10-23 4Z"/>
+ <path fill="#efc280" d="M-17-1Q-16-13-2-15Q10-19 17-7Q22 9 4 16Q-16 18-17-1Z"/>
+ <path fill="#fff9e9" d="M-11 5Q-16-8-4-12Q8-16 14-5Q-2-14-11 5Z"/>
+ <path fill="#dc9948" d="M-8 4C-11-7 6-11 10-3Q16 10 0 11Q-6 11-8 4"/>
+ <path fill="#f9e7bf" d="M-8 5C-12-3 0-10 7-5Q-4-6-4 3Q4 7 6-2Q12 6 3 9Q-3 11-8 5"/>
+ <path fill="#b2743c" d="M-2 2Q-2-4 4-2Q4 2-2 2"/>
+ <path fill="#f9e7bf" d="M-19-4Q-10 14 9 10Q-4 22-16 13Z"/>
+ <path fill="#fff9e9" d="M-23 1Q-17 15-2 15Q11 16 19 6Q15 22 0 22Q-20 23-23 1Z"/>
+ <path fill="#fff9e9" d="M16-11Q26 1 12 9Q18-1 16-11Z"/></g><g transform="translate(39 68) rotate(45) scale(1.03)">
+ <path fill="#f9e7bf" d="M-23 2Q-27-11-15-14Q-12-24-1-21Q9-25 14-17Q26-15 22-4Q29 7 17 14Q10 24 1 21Q-11 26-16 15Q-25 12-23 2Z"/>
+ <path fill="#fff9e9" d="M-23 4Q-26-12-15-14Q-11-24 1-21Q10-24 15-15Q4-19-5-14Q-20-10-23 4Z"/>
+ <path fill="#efc280" d="M-17-1Q-16-13-2-15Q10-19 17-7Q22 9 4 16Q-16 18-17-1Z"/>
+ <path fill="#fff9e9" d="M-11 5Q-16-8-4-12Q8-16 14-5Q-2-14-11 5Z"/>
+ <path fill="#dc9948" d="M-8 4C-11-7 6-11 10-3Q16 10 0 11Q-6 11-8 4"/>
+ <path fill="#f9e7bf" d="M-8 5C-12-3 0-10 7-5Q-4-6-4 3Q4 7 6-2Q12 6 3 9Q-3 11-8 5"/>
+ <path fill="#b2743c" d="M-2 2Q-2-4 4-2Q4 2-2 2"/>
+ <path fill="#f9e7bf" d="M-19-4Q-10 14 9 10Q-4 22-16 13Z"/>
+ <path fill="#fff9e9" d="M-23 1Q-17 15-2 15Q11 16 19 6Q15 22 0 22Q-20 23-23 1Z"/>
+ <path fill="#fff9e9" d="M16-11Q26 1 12 9Q18-1 16-11Z"/></g><g transform="translate(11 80) rotate(53) scale(1)"><path d="M0 0C-13-5-9-21-4-30Q13-14 0 0Z" fill="#438779"/></g><g transform="translate(54 87) rotate(75) scale(1)"><path d="M0 0Q7-24-3-32Q-13-17 0 0Z" fill="#245d59"/></g></g></svg></div>
+</aside>
+</div>
+</div>
+<input hidden type="file" id="files" accept="image/*" multiple><input hidden type="file" id="directory" webkitdirectory multiple>
+<div id="matchStatus" hidden role="status"></div><div id="drop" hidden>松开以导入图片或文件夹</div><div id="toast" role="status" hidden></div>
+<dialog id="folderDialog" aria-labelledby="folderTitle">
+ <div class="dialogHead"><h2 id="folderTitle">双文件夹配对</h2><button data-i="close" aria-label="关闭" data-close></button></div>
+ <p>分别选择两个文件夹，按画面相似度一对一匹配。文件名可以不同。</p>
+ <div class="folderGrid">
+  <button id="pickOriginal" class="folderCard" data-i="folder"><strong>原图文件夹</strong><span>点击选择或拖入</span><small>左侧</small></button>
+  <button id="pickEdited" class="folderCard" data-i="folder"><strong>修图文件夹</strong><span>点击选择或拖入</span><small>右侧</small></button>
+ </div>
+ <input type="file" id="originalDir" webkitdirectory multiple hidden><input type="file" id="editedDir" webkitdirectory multiple hidden>
+ <p id="folderNote" role="status"></p>
+ <div class="manageFoot"><button id="singleFolder">导入单个文件夹</button><button class="primary" id="startPair" disabled>开始配对</button></div>
+</dialog>
+<dialog id="appendDialog" aria-labelledby="appendTitle">
+ <div class="dialogHead"><h2 id="appendTitle">补充图片</h2><button data-i="close" aria-label="取消" data-close></button></div>
+ <p id="appendInfo"></p>
+ <div class="appendButtons"><button class="neutral" id="appendOriginal">添加到原图</button><button class="neutral" id="appendEdited">添加到修图</button></div>
+ <div class="manageFoot"><button id="mixedImport">替换当前列表，改用混合导入</button></div>
+</dialog>
+<dialog id="guide"><div class="dialogHead"><h2>快捷键与使用帮助</h2><button data-i="close" aria-label="关闭" data-close></button></div>
+<dl><dt>上一组 / 下一组</dt><dd><kbd>←</kbd> <kbd>→</kbd></dd><dt>移动分隔线</dt><dd>聚焦滑块后按左右键</dd><dt>交换左右</dt><dd><kbd>X</kbd></dd><dt>缩放 / 复位</dt><dd>滚轮 或 <kbd>−</kbd> <kbd>+</kbd> / <kbd>0</kbd></dd><dt>全屏 / 退出</dt><dd><kbd>F</kbd> / <kbd>Esc</kbd></dd></dl>
+<p>拖动白线查看差异。双击画面可放大或复位，放大后拖动画面可同步平移。100% 表示适应画布。</p>
+<h3>双文件夹配对</h3><p>选择原图和修图文件夹后点击「开始配对」。只比较来自不同文件夹的图片，原图默认在左。没有找到相似图片时保留为单张。在管理配对中可手动组合或拆开。</p><h3>混合导入</h3><p>拖入多张照片或整个文件夹。默认根据画面结构和轮廓配对，文件名可以完全不同。找不到相似画面时按名称或顺序分组，并标记「待核对」。连拍、重度裁剪和大幅修饰可能影响判断。</p><p>左右顺序优先参考「原图 / 精修」「before / after」等标记。没有标记时，优先将像素多的图片放左边，像素相同则沿用导入顺序。可在「管理配对」中调整。</p>
+<p>图片只在本地读取，刷新后清空。六组婚纱照由 AI 生成。每组用同一张底图演示人像修饰与调色，不会处理你导入的照片。</p></dialog>
+<dialog id="manager"><div class="dialogHead"><h2>管理配对</h2><button data-i="close" aria-label="关闭" data-close></button></div>
+<div class="chips"><button id="auto">按内容配对</button><button id="name">按名称</button><button id="order">按顺序</button><button id="manual">手动调整</button></div>
+<p id="tip"></p><div class="legend"><span></span><span>原图</span><span>修图后</span></div><div id="rows"></div>
+<div class="manageFoot"><button id="clear">全部移除</button><span id="how"></span><button id="save" class="primary">保存配对</button></div></dialog>
+<script src="./pairing.js"></script>
+<script src="./assets/samples.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
