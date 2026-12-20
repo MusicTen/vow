@@ -76,6 +76,10 @@ node --test tests/*.test.mjs
 
 GitHub Pages 从 `main` 分支的 `/docs` 目录发布。提交到这个目录的内容会公开，请勿放入客户照片或个人相册。
 
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。Copyright © 2026 MusicTen。
+
 ## English
 
 [Open vow](https://musicten.github.io/vow/) to compare original wedding photos with their retouched versions. Select **EN** in the top bar, then choose **Pair folders**. Pick originals on the left and edits on the right. The app pairs photos by visual similarity even when filenames have changed.
@@ -83,3 +87,5 @@ GitHub Pages 从 `main` 分支的 `/docs` 目录发布。提交到这个目录�
 Drag the divider to inspect skin texture, fabric or lighting. Use **Side by side** for different crops. Check uncertain pairs manually, especially for burst shots. You can try all six built-in AI examples before opening your own photos.
 
 Photos stay in your browser. Reloading clears the session. To work offline, [download the ZIP](https://github.com/MusicTen/vow/archive/refs/heads/main.zip), extract it and open `docs/index.html` with the rest of the folder intact.
+
+[MIT License](LICENSE) · Copyright © 2026 MusicTen.

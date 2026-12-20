@@ -47,7 +47,14 @@ header{flex:none;justify-content:space-between;height:clamp(70px,9.2vh,94px);pad
 .primary{color:white;background:linear-gradient(114deg,#BC4060,#942246);box-shadow:inset 0 1px #ffffff3d,0 6px 16px #91123736}
 .primary:enabled:hover{color:white;background:linear-gradient(114deg,#C1456B,#AE284B);box-shadow:0 7px 23px #A3294650}
 .primary svg{stroke-width:2.25}
-.workspace{flex:1;display:flex;gap:var(--space);min-height:0;padding:var(--space) var(--gutter) clamp(18px,2.9vh,38px)}
+.workspace{flex:1;display:flex;gap:var(--space);min-height:0;padding:var(--space) var(--gutter) 0}
+.copyright{
+ flex:none;text-align:center;font-size:.75rem;line-height:clamp(24px,3.2vh,38px);
+ padding-bottom:env(safe-area-inset-bottom,0px);color:var(--muted)
+}
+.copyright a{color:var(--accent);font-weight:600;text-decoration:none}
+.copyright a:hover,.copyright a:focus-visible{text-decoration:underline;text-underline-offset:2px}
+.focus .copyright{display:none}
 main{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column}
 .topbar,.tools{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);flex:none}
 .topbar{padding:0 0 clamp(14px,2vh,26px)}
@@ -276,7 +283,7 @@ kbd{display:inline-block;padding:2px 7px;border:1px solid var(--line);background
  .zoom{padding:1px 5px;gap:0;border-radius:13px}
  .zoom button{min-width:32px}
  #scaleBar{width:clamp(74px,25vw,130px)}
- .workspace{gap:11px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+ .workspace{gap:11px}
  .workspace aside,.closed aside{height:auto;grid-template-columns:1fr auto;padding:6px 10px 8px;gap:6px}
  .library{flex-direction:row;gap:9px;align-items:center}
  .rail{grid-column:1/-1;grid-row:2}
